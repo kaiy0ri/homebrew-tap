@@ -5,17 +5,17 @@ cask "albert" do
   on_macos do
     on_arm do
       sha256 "b8592833be174169f5621e7c4e3400b59b619c83c42d3a5d9a697c162b945f7b"
-      url "https://github.com/kamllistos/albert/releases/download/v#{version}/albert_darwin_arm64.tar.gz"
+      url "https://github.com/kaiy0ri/albert/releases/download/v#{version}/albert_darwin_arm64.tar.gz"
     end
     on_intel do
       sha256 "678b401782b8478acbc9d02a5c1792a2e5351129a4cc71c0bcdffbef5ee58b60"
-      url "https://github.com/kamllistos/albert/releases/download/v#{version}/albert_darwin_amd64.tar.gz"
+      url "https://github.com/kaiy0ri/albert/releases/download/v#{version}/albert_darwin_amd64.tar.gz"
     end
   end
 
   name "albert"
   desc "See, update and install every dev tool on your Mac in one place"
-  homepage "https://github.com/kamllistos/albert"
+  homepage "https://github.com/kaiy0ri/albert"
 
   livecheck do
     skip "Auto-generated on release."
